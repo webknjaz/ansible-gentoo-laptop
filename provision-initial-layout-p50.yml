@@ -830,6 +830,12 @@
       licenses:
       - ODbL-1.0
       unmask: yes
+    - name: gui-apps/zapfast::guru  # WhatsApp client in in Rust
+      accept_keywords:
+        list:
+        - ~amd64
+      install_stage: gui_userspace_apps
+      unmask: yes
     - name: kde-apps/dolphin  # file manager from KDE land, suggested by Hyprland
       install_stage: gui_userspace_apps
     - name: media-video/vlc  # video player
