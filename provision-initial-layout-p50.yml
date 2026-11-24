@@ -822,6 +822,14 @@
     - name: x11-misc/dunst  # notification daemon
       install_stage: gui_window_management_and_desktop_env
 
+    - name: gui-apps/sunsetr::guru  # blue light filter for Hyprland/Wayland
+      accept_keywords:
+        list:
+        - ~amd64
+      install_stage: gui_userspace_apps
+      licenses:
+      - ODbL-1.0
+      unmask: yes
     - name: kde-apps/dolphin  # file manager from KDE land, suggested by Hyprland
       install_stage: gui_userspace_apps
     - name: media-video/vlc  # video player
