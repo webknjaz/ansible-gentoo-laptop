@@ -845,6 +845,12 @@
           # Enabling custom USE-flags prevents binary build from being selected
         disabled:
         - vaapi  # triggers conflicts with media-video/ffmpeg versions
+    - name: net-im/sable-bin::guru  # Matrix client
+      accept_keywords:
+        list:
+        - ~amd64
+      install_stage: gui_userspace_apps
+      unmask: yes
     - name: net-im/signal-desktop-bin  # secure intant messenger
       install_stage: gui_userspace_apps
     - name: net-im/slack::gentoo  # corporate IM
