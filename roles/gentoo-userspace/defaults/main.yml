@@ -303,6 +303,7 @@ code_workspace:
       - ansible/ansible-lint-action
       - ansible/ansible-navigator
       - ansible/ansible-navigator-demo-ee
+      - ansible/ansible-rulebook
       - ansible/ansible-runner
       - ansible/ansible-ui
       - ansible/ansibullbot
@@ -613,6 +614,7 @@ code_workspace:
         ansible/ansible-language-server: webknjaz/ansible-language-server
         ansible/ansible-lint: webknjaz/ansible-lint
         ansible/ansible-navigator-demo-ee: webknjaz/ansible-creator-ee
+        ansible/ansible-rulebook: webknjaz/ansible--ansible-rulebook
         ansible/ansible-ui: webknjaz/ansible--ansible-ui
         ansible/ansibullbot: webknjaz/ansibullbot
         ansible/awx: webknjaz/ansible--awx
