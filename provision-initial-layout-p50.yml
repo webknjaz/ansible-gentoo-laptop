@@ -517,6 +517,8 @@
 
     - name: net-analyzer/net-snmp  # SNMP support; provides `snmpwalk`; could be pulled in by global USE-flag `snmp`
       install_stage: network_stack_tools
+    - name: net-analyzer/netcat  # The network swiss army knife; provides `nc`
+      install_stage: network_stack_tools
     - name: net-analyzer/nmap  # port knocker
       install_stage: network_stack_tools
     - name: net-analyzer/traceroute  # network path discovery
