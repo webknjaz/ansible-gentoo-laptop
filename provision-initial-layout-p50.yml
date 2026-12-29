@@ -441,6 +441,8 @@
       install_stage: hardware_stuff_with_kernel_boot
     - name: sys-fs/cryptsetup  # LUKS
       install_stage: hardware_stuff_with_kernel_boot
+    - name: sys-fs/ddrescue  # Corrupted read-error disk recovery
+      install_stage: hardware_stuff_with_kernel_boot
     - name: sys-fs/lvm2  # LVM management
       install_stage: hardware_stuff_with_kernel_boot
     - name: sys-fs/xfsprogs  # XFS resize et al. / https://wiki.gentoo.org/wiki/XFS#Expanding_a_filesystem
